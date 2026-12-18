@@ -7,7 +7,9 @@ Este repositorio contiene 02 Productos de datos con arquitectura medallón (bron
 |Comercial|Batch: clientes, productos y ventas con historial SCD2|Job_Comercial, programado cada 24 h|
 |Telemetría|Real time: lecturas de sensores de temperatura|Job_Telemetria, trigger de llegada de archivo|
 
-## Estructura
+## Estructura de carpetas
+
+Cada producto de datos tiene su carpeta en ProductosDeDatos/ y sus notebooks en números del nombre indican el orden de ejecución; el 9 es para reiniciar.
 
 ```text
 ├── README.md
